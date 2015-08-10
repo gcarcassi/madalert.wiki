@@ -1,4 +1,4 @@
-# Current rules
+# Rules for infrastructure problems
 
 | Pattern | Rule name | Description |
 |---------|-----------|-------------|
@@ -8,3 +8,10 @@
 | ![Site cannot be tested](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/site-cant-be-tested.png) | Site cannot be tested | All tests to a particular site that are remotely initiated are unknown. This can happen if the ingoing firewall rules are misconfigured. |
 | ![Site mostly can't test](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/site-mostly-cant-test.png) | Site mostly can't test | 70% of all tests initiated by a particular site are unknown. |
 | ![Site mostly can't be tested](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/site-mostly-cant-be-tested.png) | Site mostly can't be tested | 70% of all tests to a particular site that are remotely initiated are unknown. |
+
+# Rules for test failures
+
+| Pattern | Rule name | Description |
+|---------|-----------|-------------|
+| ![Outgoing problem](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/outgoing-problem.png) | Outgoing problem | 70% or more failures where this site is the source. Soft failures (yellow) is counted as a half. Missing data is excluded from the count. |
+| ![Incoming problem](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/incoming-problem.png) | Incoming problem | 70% or more failures where this site is the destination. Soft failures (yellow) is counted as a half. Missing data is excluded from the count. |
