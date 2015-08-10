@@ -13,5 +13,5 @@
 
 | Pattern | Rule name | Description |
 |---------|-----------|-------------|
-| ![Incoming tests failure](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/incoming-problem.png) | Incoming tests failure| 70% or more failures where this site is the destination. Soft failures (yellow) is counted as a half. Missing data is excluded from the count. |
 | ![Outgoing tests failure](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/outgoing-problem.png) | Outgoing tests failure | 70% or more failures where this site is the source. Soft failures (yellow) is counted as a half. Missing data is excluded from the count. |
+| ![Incoming tests failure](https://raw.githubusercontent.com/gcarcassi/madalert/master/src/main/resources/incoming-problem.png) | Incoming tests failure| 70% or more failures where this site is the destination. Soft failures (yellow) is counted as a half. Missing data is excluded from the count. |
